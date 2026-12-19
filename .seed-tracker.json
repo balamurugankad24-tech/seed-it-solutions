@@ -1,6 +1,5 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T09:43:10.608Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -103,7 +102,21 @@
         "python3"
       ],
       "lastSolvedAt": "2026-12-18T09:43:10.608Z"
+    },
+    "Q0.59": {
+      "questionId": "Q0.59",
+      "title": "Check Power of Two",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.59-check-power-of-two",
+      "lastSolvedAt": "2026-12-19T13:11:34.059Z"
     }
   },
-  "projects": []
+  "projects": [],
+  "lastSynced": "2026-12-19T13:11:34.059Z"
 }
