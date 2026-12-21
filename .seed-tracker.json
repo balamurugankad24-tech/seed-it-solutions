@@ -1,5 +1,6 @@
 {
   "version": "2.0.0",
+  "lastSynced": "2026-12-21T06:09:52.925Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -115,8 +116,26 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.59-check-power-of-two",
       "lastSolvedAt": "2026-12-19T13:11:34.059Z"
+    },
+    "Q0.10": {
+      "questionId": "Q0.10",
+      "title": "Check Odd or Even Number",
+      "slug": "basic-level-0-datatypes-10",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.10-check-odd-or-even-number",
+      "languages": [
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-21T06:09:52.925Z"
     }
   },
-  "projects": [],
-  "lastSynced": "2026-12-19T13:11:34.059Z"
+  "projects": []
 }
